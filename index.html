@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Portafolio Profesional - Gabriel Torres</title>
+
+<style>
+/* ===== MODELO DE CAJA ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== VARIABLES DE COLOR (PALETA) ===== */
+:root {
+    --color-primario: #1e3c72;
+    --color-secundario: #2a5298;
+    --color-acento: #00c6ff;
+    --color-fondo: #f5f7fa;
+    --color-texto: #333;
+}
+
+/* ===== ESTILO GENERAL ===== */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    background: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+/* ===== HEADER (CON GRADIENT) ===== */
+.header {
+    background: linear-gradient(135deg, var(--color-primario), var(--color-secundario));
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.header nav {
+    margin-top: 10px;
+}
+
+.header nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* HOVER */
+.header nav a:hover {
+    color: var(--color-acento);
+}
+
+/* ===== PERFIL ===== */
+.perfil {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.card-profile {
+    background: white;
+    padding: 30px;
+    max-width: 500px;
+    text-align: center;
+    border-radius: 20px;
+
+    /* RGBA */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card-profile img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+/* TIPOGRAFÍA */
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    margin-top: 15px;
+    color: var(--color-secundario);
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* ===== SKILLS ===== */
+.skills {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.skill {
+    background: var(--color-secundario);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+/* HOVER */
+.skill:hover {
+    background: var(--color-acento);
+    transform: scale(1.05);
+}
+
+/* ===== CONTACTO ===== */
+.contacto {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.btn-contact {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    background: var(--color-primario);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+/* HOVER */
+.btn-contact:hover {
+    background: var(--color-acento);
+    color: black;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: var(--color-primario);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <h1>Perfil Profesional</h1>
+    <nav>
+        <a href="#perfil">Perfil</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<!-- PERFIL -->
+<section id="perfil" class="perfil">
+    <div class="card-profile">
+        <img src="fotos/yo.jpeg" alt="Foto de Gabriel">
+
+        <h2>Gabriel Alexander Torres</h2>
+
+        <p>
+            Soy estudiante de Ingeniería en Sistemas con un fuerte interés en el desarrollo de software.
+            Desde que inicié en la universidad, me ha motivado comprender cómo funcionan los sistemas
+            y crear soluciones prácticas mediante la programación.
+        </p>
+
+        <p>
+            He desarrollado proyectos académicos como aplicaciones de escritorio en C# para gestión de ventas,
+            bases de datos en SQL Server aplicando seguridad y normalización, y actualmente estoy ampliando
+            mis conocimientos en servicios en la nube mientras estudio para la certificación AWS Cloud Practitioner.
+        </p>
+
+        <h3>Enfoque Profesional</h3>
+        <p>
+            Me interesa desarrollarme como Backend Developer y también crear aplicaciones web completas,
+            combinando lógica de negocio, bases de datos y tecnologías modernas. Me gusta construir sistemas
+            funcionales y bien estructurados que resuelvan problemas reales.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills">
+    <h2>Habilidades</h2>
+
+    <div class="skills-container">
+        <div class="skill">HTML & CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">C# (.NET)</div>
+        <div class="skill">SQL Server</div>
+        <div class="skill">Modelado de Bases de Datos</div>
+        <div class="skill">AWS CP</div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <a href="#" class="btn-contact">LinkedIn</a>
+    <a href="#" class="btn-contact">GitHub</a>
+    <a href="mailto:tuemail@gmail.com" class="btn-contact">Email</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 Gabriel Torres | "Aprendiendo, construyendo y evolucionando en tecnología"</p>
+</footer>
+
+</body>
+</html>
